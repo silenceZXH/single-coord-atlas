@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="ibg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BEE0FF"/>
+      <stop offset="50%" stop-color="#D7D5FF"/>
+      <stop offset="100%" stop-color="#FFD8F4"/>
+    </linearGradient>
+    <pattern id="igrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#727ED4" stroke-opacity="0.18" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#ibg)"/>
+  <rect width="512" height="512" rx="96" fill="url(#igrid)"/>
+
+  <!-- Offset Shadow Card -->
+  <rect x="92" y="92" width="344" height="344" rx="64" fill="#9CA6EB" stroke="#231B3E" stroke-width="10"/>
+
+  <!-- Main 4-Quadrant Board -->
+  <rect x="76" y="76" width="344" height="344" rx="64" fill="#FFFFFF" stroke="#231B3E" stroke-width="10"/>
+  <clipPath id="boardClip">
+    <rect x="81" y="81" width="334" height="334" rx="59"/>
+  </clipPath>
+  <g clip-path="url(#boardClip)">
+    <rect x="81" y="81" width="167" height="167" fill="#FFEAD2"/>
+    <rect x="248" y="81" width="167" height="167" fill="#FFE0DC"/>
+    <rect x="81" y="248" width="167" height="167" fill="#D8F2E7"/>
+    <rect x="248" y="248" width="167" height="167" fill="#DCE5F0"/>
+  </g>
+
+  <!-- Cross Axes -->
+  <line x1="248" y1="98" x2="248" y2="398" stroke="#231B3E" stroke-opacity="0.45" stroke-width="7" stroke-dasharray="16 12"/>
+  <line x1="98" y1="248" x2="398" y2="248" stroke="#231B3E" stroke-opacity="0.45" stroke-width="7" stroke-dasharray="16 12"/>
+
+  <!-- Cute Dots -->
+  <circle cx="152" cy="154" r="14" fill="#D96B1C"/>
+  <circle cx="342" cy="160" r="14" fill="#D64541"/>
+  <circle cx="332" cy="340" r="14" fill="#3B5978"/>
+
+  <!-- Center-Bottom-Left Big Heart Pin -->
+  <g transform="translate(174, 314)">
+    <circle cx="0" cy="0" r="56" fill="#FF7CA8" opacity="0.28"/>
+    <path d="M0 34 C0 34 -42 6 -42 -20 C-42 -36 -29 -48 -14 -48 C-4 -48 0 -42 0 -36 C0 -42 4 -48 14 -48 C29 -48 42 -36 42 -20 C42 6 0 34 0 34 Z"
+      fill="#FF6FA5" stroke="#231B3E" stroke-width="9" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Corner Sparkles -->
+  <path d="M74 44 Q74 68 98 68 Q74 68 74 92 Q74 68 50 68 Q74 68 74 44Z" fill="#FFE074" stroke="#231B3E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M438 408 Q438 430 460 430 Q438 430 438 452 Q438 430 416 430 Q438 430 438 408Z" fill="#6EE7B7" stroke="#231B3E" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Crosshair badge top-right -->
+  <g transform="translate(418, 94)">
+    <circle cx="0" cy="0" r="34" fill="#8BE9FD" stroke="#231B3E" stroke-width="8"/>
+    <circle cx="0" cy="0" r="13" fill="#FFFFFF" stroke="#231B3E" stroke-width="6"/>
+    <line x1="-44" y1="0" x2="44" y2="0" stroke="#231B3E" stroke-width="7"/>
+    <line x1="0" y1="-44" x2="0" y2="44" stroke="#231B3E" stroke-width="7"/>
+  </g>
+</svg>
